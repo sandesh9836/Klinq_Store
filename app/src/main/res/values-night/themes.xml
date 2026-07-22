@@ -1,0 +1,10 @@
+<resources>
+
+    <style name="Base.Theme.KlinqStore" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@android:color/white</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.KlinqStore" parent="Base.Theme.KlinqStore" />
+
+</resources>
